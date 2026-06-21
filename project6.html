@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1>Application form</h1>
+    <form>
+    <fieldset>
+     <legend>Personel Information</legend>
+       <lable>Full name</lable><br><br>
+       <input type="text" id="Fullname" name="Fullname"><br><br>
+       <lable>Gender</lable><br><br>
+       <input type="radio" name="subject" value="male"> Male<br><br>
+       <input type="radio" name="subject" value="female"> Female<br><br>
+       <input type="radio" name="subject" value="others"> Others<br><br>
+       <lable for="email"> Email:</lable><br><br>
+       <input type="text" id="email" name="email"><br><br>
+       <lable for="birthday">Birthday</lable><br><br>
+       <input type="date" id="birthday" name="birthday"><br><br>
+        <label for="email">Image:</label><br><br>
+      <input type="file" name="fileupload" accept="image/*" /><br><br>
+      <lable for="continent">Continent:</lable><br><br>
+      <select>
+        <option>Asia</option>
+        <option>Africa</option>
+        <option>North America</option>
+        <option>South America</option>
+        <option>Europe</option>
+        <option>Australia</option>
+        </select><br><br>
+        <centre>
+         <input type="submit" name="submit" value="Submit" />
+        <input type="reset" name="reset" value="Reset" />
+        </centre> 
+</body>
+</html>
